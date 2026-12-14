@@ -21,6 +21,8 @@ export const buildEntityEndpoint = (entity: Entity) => `${backendUrl}${entity['@
 
 const axiosInstance = axios.create();
 axiosInstance.defaults.withCredentials = true
+// Marks API calls as XHR so Symfony doesn't store them as the post-login target path
+axiosInstance.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
 
 export const makeRequest = async (url: string, method: Method = 'get', data: Object = {}): Promise<AxiosResponse> =>
   axiosInstance({method, url, headers: {}, data});

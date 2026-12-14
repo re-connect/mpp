@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer show *)",
+      "Bash(composer validate)",
+      "Bash(composer outdated)",
+      "Bash(gh pr list *)",
+      "Bash(gh pr view *)",
+      "Bash(php -v)",
+      "Bash(php -m)",
+      "Bash(php bin/console list)",
+      "Bash(php bin/console debug:router*)",
+      "Bash(php bin/console debug:container *)",
+      "Bash(php bin/console debug:config *)",
+      "Bash(php bin/console debug:firewall*)",
+      "Bash(php bin/phpunit *)",
+      "Bash(symfony server:status)"
+    ],
+    "ask": [
+      "Bash(make ci*)",
+      "Bash(make cs)",
+      "Bash(make stan)",
+      "Bash(make rector)",
+      "Bash(make fix)",
+      "Bash(make test*)",
+      "Bash(make fixture)",
+      "Bash(php bin/console doctrine*)",
+      "Bash(bin/console doctrine*)",
+      "Bash(symfony console doctrine*)",
+      "Bash(yarn build*)"
+    ],
+    "deny": [
+      "Bash(psql *)",
+      "Bash(sudo *)",
+      "Bash(make deploy-*)",
+      "Bash(dep deploy*)",
+      "Bash(vendor/bin/dep *)",
+      "Read(./.env.local)",
+      "Read(./.env.*.local)",
+      "Read(./config/secrets/prod/**)",
+      "Read(./config/secrets/preprod/**)"
+    ]
+  }
+}
